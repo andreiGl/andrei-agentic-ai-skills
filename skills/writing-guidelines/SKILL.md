@@ -75,7 +75,9 @@ so they read as padding to a colleague and as filler to you a month later.**
 - **Throat-clearing openers.** "Here's the thing," "It turns out," "The truth is,"
   "Let me be clear." Cut them and state the point.
 - **Binary contrast.** "It's not X, it's Y," "The problem isn't X. It's Y," "not just X
-  but Y." State Y and drop the negation.
+  but Y." State Y and drop the negation. The same shape in smaller forms counts too:
+  "That holds in practice, not just in the code," or "not only X but also Y" used as
+  emphasis.
   *Exception:* keep the negation where it names a claim you are actually correcting and
   the reader needs to see which claim. "That figure is damage valuation, not a tax"
   answers someone who called it a tax. Cut it where nobody claimed X - there it's
@@ -88,6 +90,11 @@ so they read as padding to a colleague and as filler to you a month later.**
 - **Meta-commentary.** "In this section we'll...", "As we'll see...", "Let me walk you
   through," "Now for the interesting part," "Notice what happened here," "And here's
   where it gets interesting." Let the document move.
+- **Self-verification reports.** "I checked X myself," "I verified," "I read the report
+  by hand." In PR comments, issue comments, and review replies, state what the evidence
+  shows and where it comes from. The check belongs to the work, not to the prose.
+  Bad: "I read the report's test tree myself." Good: "The report shows each of the four
+  cases passing."
 - **Vague declaratives.** "The implications are significant" names nothing. Name the
   implication, or cut the sentence.
 - **Hidden actors.** Passive voice and inanimate subjects both drop the person who acted.
@@ -176,6 +183,9 @@ the principle.
 - [ ] STE discipline holds: one instruction per sentence, no semicolons, simple tenses,
       20/25-word caps
 - [ ] One term per thing throughout. No synonym rotation for the same object
+- [ ] No `not X, it's Y` contrasts, including `not just` and `not only` used as emphasis
+- [ ] No self-verification reports (`I checked ... myself`, `I verified`). State the
+      result and its source
 
 The structural rules carry across languages unchanged. The verb pairs are English-only -
 *Other languages* makes the same split for the tell lists. The full 53-rule summary of
