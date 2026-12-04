@@ -22,6 +22,9 @@ for another to read.**
   domain term is genuinely unavoidable, say what it refers to in the same sentence.
   Section headings count: a heading you just made up costs the reader a decoding step
   before they reach the content under it.
+- Use ordinary words when reporting results. Prefer "7 of 8 tests failed" to "the run
+  emitted its outcomes", and "the fix works" to "the fixed-side passing assertions came
+  from the fix". Keep the technical qualifiers that change the claim.
 - Clarity outranks brevity. Where another rule says be terse, it means cut what the
   reader doesn't need - never make what remains harder to follow. Don't compress until it
   turns cryptic; don't pad to sound thorough.
