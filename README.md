@@ -139,9 +139,8 @@ comments and commit messages, and equally reports, emails, and forum posts.
 
 ### Skill evaluation
 
-| Skill | What it does |
-| :--- | :--- |
-| [`skill-activation-check`](skills/skill-activation-check) | Measures whether a skill triggers: a labelled set of positive, distractor, and sibling requests, one sandboxed headless session per row, scored as recall/precision/F1 with a 0.7/0.7 gate; `--repeat N` gives strict all-runs verdicts with per-row fire rates (flake vs real miss in one pass); rows can stage files into the sandbox for artifact-dependent tasks; setup/login failures stop the suite instead of scoring as misses (gateway-token logins only); `optimize-description.py` closes the loop by proposing and testing description rewrites |
+- [`skill-activation-check`](skills/skill-activation-check) measures whether a skill triggers. It runs a labelled set of positive, distractor, and sibling requests in sandboxed headless sessions. Scores cover recall, precision, and F1, with a 0.7/0.7 gate. `--repeat N` reports strict all-runs verdicts and per-row fire rates. Rows can stage files in the sandbox. Setup and login failures stop the suite instead of scoring as misses. This limit applies to gateway-token logins only. `optimize-description.py` proposes and tests description rewrites.
+- [`skill-validate`](skills/skill-validate) checks a skill against the Agent Skills open standard. It validates frontmatter, names, file structure, required content, and external tool declarations. It complements `skill-activation-check`, which measures trigger behavior.
 
 The sandbox stages only the skill under test (plus any sibling a routing row names) into a
 temp `HOME` with no hooks, no MCP servers, and no other skills, and locks the session's
